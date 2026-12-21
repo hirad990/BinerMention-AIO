@@ -19,7 +19,7 @@ Color binerScaffoldBackground(BuildContext context) =>
         : Theme.of(context).colorScheme.surface;
 
 /// Shared Material 3 theme with a Persian-friendly typeface and adaptive surfaces.
-ThemeData buildBinerTheme(Brightness brightness, {Color? seedColor}) {\n  final accentColor = seedColor ?? BinerPreferences.instance.accent;
+ThemeData buildBinerTheme(Brightness brightness, {Color? seedColor}) {  final accentColor = seedColor ?? BinerPreferences.instance.accent;
   final dark = brightness == Brightness.dark;
   final ios = defaultTargetPlatform == TargetPlatform.iOS;
   final base = dark ? ThemeData.dark(useMaterial3: true) : ThemeData.light(useMaterial3: true);
