@@ -26,7 +26,7 @@ import 'package:image_picker/image_picker.dart';
 import 'package:intl/intl.dart';
 import 'package:video_player/video_player.dart';
 
-cBg = Color(0xFF000000), cPanel = Color(0xF2000000), cLine = Color(0x442F3336), cMuted = Color(0xFF71767B), cGlass = Color(0xFF16181C);
+const cBg = Color(0xFF000000);const cPanel = Color(0xF2000000);const cLine = Color(0x442F3336);const cMuted = Color(0xFF71767B);const cGlass = Color(0xFF16181C);
 Color get cBlue => BinerPreferences.instance.accent;
 
 class BinerLiveApp extends StatefulWidget {
